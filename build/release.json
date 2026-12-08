@@ -1,0 +1,66 @@
+{
+  "provider_type": "ruckus",
+  "repository": "certimate-go/plugin-provider-ruckus-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "cab3c0f3526fcfc1006ef29f2a39b910531b437a",
+  "build_run_id": "48040123718",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5839755,
+      "sha256": "f773add2708ce1e7f58a98b604868f16719ece0b6c7d3b5e1c593bbec1e30f5d"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5490715,
+      "sha256": "e61100eaeb025362f04ddc92fece94363c3eb10b21d7cef25b12d8b38fee5770"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5810145,
+      "sha256": "79613ba795c6adb40c40878707a1123af2e8a92db011b0e28fcf764113043b98"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5501436,
+      "sha256": "248c80ad75e71078cfe42acd4a98a2ae796347157fa5ef548c982830769f5eac"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5255640,
+      "sha256": "c995b952753bba44f86bf9aac959f14fbbd1344c1e09b1518b0f6190de7a57f9"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5610501,
+      "sha256": "167988b055c135b8a8a0a59ad265a5ffb4e88768d05fdf59acc8bfa23990cf2e"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5960959,
+      "sha256": "ea620c95b3e3516e1ade18e5bc038a371496fd1b1fa2596fe782eefa872c3936"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5376962,
+      "sha256": "65f0b0b04f26e89d3f46586dc6eaeb1c160f681a679f9eaafa4da8159cb79b4e"
+    }
+  ]
+}

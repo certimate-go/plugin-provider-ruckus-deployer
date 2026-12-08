@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "ruckus",
+  "binary": "ruckus.exe",
+  "capability": "deploy",
+  "category": "other",
+  "description": "Replace the HTTPS certificate on a RUCKUS Unleashed or ZoneDirector controller.",
+  "display_name_key": "plugin.ruckus.name",
+  "icon": "logo.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "ruckus",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

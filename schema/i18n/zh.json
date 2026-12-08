@@ -1,0 +1,8 @@
+{
+  "plugin.ruckus.name": "RUCKUS Unleashed / ZoneDirector",
+  "plugin.ruckus.description": "为 RUCKUS Unleashed 或 ZoneDirector 控制器更新 HTTPS 证书。",
+  "plugin.ruckus.access.serverUrl.label": "服务地址",
+  "plugin.ruckus.access.username.label": "用户名",
+  "plugin.ruckus.access.password.label": "密码",
+  "plugin.ruckus.access.allowInsecureConnections.label": "跳过 TLS 证书校验"
+}

@@ -1,0 +1,8 @@
+{
+  "plugin.ruckus.name": "RUCKUS Unleashed / ZoneDirector",
+  "plugin.ruckus.description": "Replace the HTTPS certificate on a RUCKUS Unleashed or ZoneDirector controller.",
+  "plugin.ruckus.access.serverUrl.label": "Server URL",
+  "plugin.ruckus.access.username.label": "Username",
+  "plugin.ruckus.access.password.label": "Password",
+  "plugin.ruckus.access.allowInsecureConnections.label": "Skip TLS certificate verification"
+}
